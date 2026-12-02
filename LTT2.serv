@@ -1,20 +1,23 @@
 rulesetdir LTT2
 
 
-set unitwaittime_style ACTIVITIES   
+#set unitwaittime_style ACTIVITIES   
 #set unitwaittime_extended enabled # unitwaittime also applies to newly-built and captured/bribed units
 
 # map
-set mapsize "PLAYER"
-set tilesperplayer 300
-set generator "FRACTAL"
-set topology "WRAPX|WRAPY|ISO|HEX"
+set mapsize "XYSIZE"
+set xsize 37
+set ysize 36
+set landmass 45
+# 37 x 36 = 1,260 tiles x 45% landmass = 599.4 land tiles / 2 = 299.7 tiles each
+set generator "RANDOM"
+set topology "ISO|HEX"
+lua cmd mirroring_style = "MIRROR_X"
 set startpos "ALL"
-set landmass 75
 set steepness 50
 set temperature 70
 set wetness 30
-set alltemperate enabled
+set alltemperate disabled
 set tinyisles disabled
 set separatepoles "ENABLED"
 set singlepole "DISABLED"
@@ -146,6 +149,12 @@ set homecaughtunits "ENABLED"
 
 # Players
 set nationset all
-read players.serv
+set aifill 1
+
+aitoggle AI*1
+playernation AI*1 Mitanni 1 Shoilf
+
+lua cmd mirroring:add_player("Cornish", "el_perdedor")
+
 hard
 

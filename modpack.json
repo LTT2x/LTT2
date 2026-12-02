@@ -1,10 +1,10 @@
 {
   "info": {
     "options": "+modpack-1.0",
-    "base_url": "https://raw.githubusercontent.com/LTT2x/LTT2/Duel003",
-    "name": "Duel003",
+    "base_url": "https://raw.githubusercontent.com/LTT2x/LTT2/Duel004",
+    "name": "Duel004",
     "type": "Ruleset",
-    "version": "2026-10-25_1"
+    "version": "2026-12-02_1"
   },
   "files": [
     { "url": "LTT2_local.serv", "dest": "LTT2.serv" },
@@ -13,6 +13,9 @@
     "LTT2/effects.ruleset",
     "LTT2/game.ruleset",
     "LTT2/governments.ruleset",
+    "LTT2/json.lua",
+    "LTT2/logging.lua",
+    "LTT2/mirroring.lua",
     "LTT2/nations.ruleset",
     "LTT2/parser.lua",
     "LTT2/README.LTT",
